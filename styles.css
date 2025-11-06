@@ -1,0 +1,86 @@
+
+*{
+  margin: 0;
+
+}
+body{
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  
+  
+}
+.cv-container{
+  background-color: rgb(254, 210, 218);
+  padding: 20px;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 8px;
+}
+
+main section{
+  margin-bottom: 1rem;
+
+}
+
+
+header{
+padding: 2rem, 1rem;
+
+}
+
+.name{
+  font-size: 26px;
+}
+
+.job-title{
+  font-size: 16px;
+}
+
+.contact-details{
+  display: flex;
+  padding: 10px;
+  gap: 1rem;
+}
+
+h2{
+  font-size: 16px;
+margin-top: 1rem;}
+
+header p{
+  font-size: 14px;
+}
+h3{
+  font-size: 14px;
+}
+
+h3 span{
+font-size: 10px;
+font-weight: 500;
+}
+
+.dates{
+  font-size:10px ;
+  font-weight: bold;
+}
+
+p{
+  font-size: 12px;
+}
+
+ul,li{
+  font-size: 12px;
+}
+
+.job-header,
+.edu-header,
+.job-title{
+  display: flex;
+  justify-content: space-between;
+}
+
+.reference-dates{
+display:  flex;
+  justify-content: flex-end;
+}
